@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data & local workspace (never share personal run data)
+server/data/
+server/workspace/
+data/
+workspace/
+
+# Dependencies & builds
+node_modules/
+server/node_modules/
+server/dist/
+app/.build/
+app/.swiftpm/
+dist/
+*.log
+.DS_Store
